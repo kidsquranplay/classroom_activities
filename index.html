@@ -1,126 +1,79 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172554">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#203b91">
   <title>KIDS QURAN PLAY — Interactive Quran Learning Platform</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&family=Noto+Sans+Arabic:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="ambient ambient-c"></div>
   <div id="app" class="app-shell">
     <section id="authView" class="auth-layout">
       <div class="brand-panel">
+        <div class="brand-glow"></div>
         <img class="brand-logo-landscape" src="./LOGO%20L.png" alt="KIDS QURAN PLAY logo" onerror="this.hidden=true">
         <div class="brand-arabic-title" dir="rtl">هَيَّا نَتَعَلَّمُ الْقُرْآنَ</div>
         <div class="brand-name">KIDS QURAN <span>PLAY</span></div>
         <div class="brand-subtitle">Interactive Quran Learning Platform</div>
         <div class="hero-arabic" dir="rtl">اَلْقُرْآنُ نُورٌ</div>
-        <p class="hero-caption">Learn · Play · Explore</p>
-        <div class="floating-tile tile-one">أَ</div><div class="floating-tile tile-two">بِ</div>
-        <div class="floating-star star-one">✦</div><div class="floating-star star-two">✧</div>
+        <p class="hero-caption">LEARN <i>•</i> PLAY <i>•</i> EXPLORE</p>
+        <div class="floating-tile tile-one">أَ</div><div class="floating-tile tile-two">بِ</div><div class="floating-tile tile-three">تُ</div>
+        <div class="floating-star star-one">✦</div><div class="floating-star star-two">✧</div><div class="floating-star star-three">✦</div>
+        <div class="brand-bottom-note"><span>✧</span> A joyful journey of Quran learning <span>✧</span></div>
       </div>
       <div class="auth-card">
-        <div class="auth-tabs">
-          <button class="tab active" data-auth-tab="login">Log in</button>
-          <button class="tab" data-auth-tab="register">Request access</button>
-        </div>
+        <div class="auth-card-top"><span class="auth-emblem">بِسْمِ اللَّهِ</span><span class="secure-label">✦ LEARNING SPACE</span></div>
+        <div class="auth-tabs"><button class="tab active" data-auth-tab="login">Log in</button><button class="tab" data-auth-tab="register">Request access</button></div>
         <form id="loginForm" class="auth-form">
-          <div class="eyebrow">WELCOME BACK</div>
-          <h1>Ready to play?</h1>
-          <p class="muted">Sign in to explore Quran classroom activities.</p>
+          <div class="eyebrow">WELCOME BACK</div><h1>Ready to play?</h1><p class="muted">Sign in to explore Quran classroom activities.</p>
           <label>Email address<input name="email" type="email" placeholder="teacher@example.com" autocomplete="username" required></label>
           <label>Password<input name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required></label>
           <button class="primary-btn" type="submit">Log in <span>→</span></button>
           <div class="form-note">Access is provided by the platform administrator.</div>
         </form>
         <form id="registerForm" class="auth-form hidden">
-          <div class="eyebrow">JOIN KIDS QURAN PLAY</div>
-          <h1>Request access</h1>
-          <p class="muted">Send your details to the administrator. Your account will be activated after approval.</p>
-          <label>Your name<input name="name" type="text" placeholder="Full name" required></label>
-          <label>Email address<input name="email" type="email" placeholder="teacher@example.com" required></label>
-          <button class="primary-btn" type="submit">Send request <span>→</span></button>
-          <div class="form-note">You will be able to log in after your access is approved.</div>
+          <div class="eyebrow">JOIN KIDS QURAN PLAY</div><h1>Request access</h1><p class="muted">Send your details to the administrator. Your account will be activated after approval.</p>
+          <label>Your name<input name="name" type="text" placeholder="Full name" required></label><label>Email address<input name="email" type="email" placeholder="teacher@example.com" required></label>
+          <button class="primary-btn" type="submit">Send request <span>→</span></button><div class="form-note">You will be able to log in after your access is approved.</div>
         </form>
         <div id="authMessage" class="message" role="status"></div>
+        <div class="auth-foot"><span>NO MUSIC</span><b>·</b><span>CHILD-FRIENDLY</span><b>·</b><span>LEARN BY PLAYING</span></div>
       </div>
     </section>
 
     <section id="dashboardView" class="hidden">
       <header class="topbar">
-        <a class="mini-brand" href="#"><img class="mini-logo" src="./LOGO%20S.png" alt="" onerror="this.hidden=true"><span><b class="mini-arabic" dir="rtl">أَلْعَابُ الْقُرْآنِ</b><br>KIDS QURAN <b>PLAY</b><small>Interactive Quran Learning Platform</small></span></a>
-        <div class="top-actions"><span id="welcomeUser" class="welcome-user"></span><button id="adminNav" class="soft-btn hidden">Admin Panel</button><button id="logoutBtn" class="outline-btn">Log out</button></div>
+        <a class="mini-brand" href="#"><img class="mini-logo-landscape" src="./LOGO%20L.png" alt="" onerror="this.hidden=true"><span class="brand-fallback">KIDS QURAN <b>PLAY</b><small>Interactive Quran Learning Platform</small></span></a>
+        <div class="top-actions"><span id="welcomeUser" class="welcome-user"></span><button id="adminNav" class="soft-btn hidden">✦ Admin Panel</button><button id="logoutBtn" class="outline-btn">Log out</button></div>
       </header>
       <main class="main-content">
-        <section class="welcome-banner">
-          <div><div class="eyebrow light">YOUR CLASSROOM PLAYGROUND</div><h1>Let’s make Quran learning <em>joyful!</em></h1><p>Choose an activity and bring your classroom to life.</p></div>
-          <div class="banner-arabic" dir="rtl">هَيَّا نَتَعَلَّمُ!</div>
-          <span class="banner-spark">✦</span>
-        </section>
-        <section class="section-heading"><div><div class="eyebrow">EXPLORE ACTIVITIES</div><h2>Activity categories</h2><p class="muted">Pick a learning area to explore its games.</p></div><div class="activity-count"><strong id="gameCount">0</strong><span>activities</span></div></section>
+        <section class="welcome-banner"><div class="welcome-copy"><div class="eyebrow light">YOUR CLASSROOM PLAYGROUND</div><h1>Let’s make Quran learning <em>joyful!</em></h1><p>Choose an activity, collect stars and grow your knowledge.</p><div class="banner-pills"><span>✦ 100+ activities</span><span>☾ Learn at your pace</span><span>⌁ No music</span></div></div><div class="banner-art"><div class="banner-orbit orbit-one"></div><div class="banner-orbit orbit-two"></div><div class="banner-arabic" dir="rtl">هَيَّا نَتَعَلَّمُ!</div><span class="banner-letter letter-a">أَ</span><span class="banner-letter letter-b">بَ</span><span class="banner-star">✦</span></div></section>
+        <section class="section-heading"><div><div class="eyebrow">EXPLORE ACTIVITIES</div><h2>Learning categories</h2><p class="muted">Choose a subject and discover its activities.</p></div><div class="activity-count"><strong id="gameCount">100</strong><span>activities</span></div></section>
         <div id="categoryGrid" class="category-grid"></div>
-        <section class="section-heading recent-heading"><div><div class="eyebrow">READY WHEN YOU ARE</div><h2>All activities</h2></div></section>
+        <section class="section-heading recent-heading"><div><div class="eyebrow">READY WHEN YOU ARE</div><h2 id="allGamesHeading">All activities</h2><p class="muted">Small steps, bright minds and joyful learning.</p></div><button id="showAllGames" class="soft-btn hidden">← Show all</button></section>
         <div id="gameGrid" class="game-grid"></div>
-        <div id="emptyGames" class="empty-state"><div class="empty-icon">✦</div><h3>Your activity library is getting ready!</h3><p>No games have been added yet. New classroom activities will appear here when the administrator publishes them.</p></div>
-      </main>
-      <footer class="footer">KIDS QURAN PLAY <span>·</span> Learn with joy, teach with purpose.</footer>
+        <div id="emptyGames" class="empty-state hidden"><div class="empty-icon">✦</div><h3>Your activity library is getting ready!</h3><p>New classroom activities will appear here when the administrator publishes them.</p></div>
+      </main><footer class="footer">KIDS QURAN PLAY <span>✦</span> Learn with joy, teach with purpose.</footer>
     </section>
 
     <section id="adminView" class="hidden">
-      <header class="topbar">
-        <a class="mini-brand" href="#"><img class="mini-logo" src="./LOGO%20S.png" alt="" onerror="this.hidden=true"><span><b class="mini-arabic" dir="rtl">أَلْعَابُ الْقُرْآنِ</b><br>KIDS QURAN <b>PLAY</b><small>Master Admin Console</small></span></a>
-        <div class="top-actions"><button id="backDashboard" class="soft-btn">← Dashboard</button><button id="adminLogoutBtn" class="outline-btn">Log out</button></div>
-      </header>
-      <main class="main-content admin-content">
-        <div class="admin-title"><div><div class="eyebrow">CONTROL CENTER</div><h1>Master Admin Dashboard</h1><p class="muted">Manage access, activities and your classroom library.</p></div><div class="admin-crown">✦ ADMIN</div></div>
-        <div class="stats-grid">
-          <div class="stat-card"><span>Registered users</span><strong id="userStat">—</strong><small>Accounts in your platform</small></div>
-          <div class="stat-card"><span>Published games</span><strong id="gameStat">0</strong><small>Activities available to teachers</small></div>
-          <div class="stat-card"><span>Access requests</span><strong id="pendingStat">—</strong><small>Waiting for your review</small></div>
-        </div>
-        <div class="admin-tabs">
-          <button class="admin-tab active" data-admin-tab="games">＋ Add Game</button>
-          <button class="admin-tab" data-admin-tab="users">♙ User Management</button>
-        </div>
-        <section id="gamesAdmin" class="admin-panel">
-          <div class="panel-heading"><div><h2>Game Library</h2><p class="muted">Add a self-contained HTML game. It will appear in the teacher dashboard after publishing.</p></div><span class="pill">HTML GAME MODULE</span></div>
-          <form id="addGameForm" class="game-form">
-            <div class="form-grid">
-              <label>Game title<input name="title" required maxlength="70" placeholder="e.g. Find the Missing Letter"></label>
-              <label>Category<select name="category" required><option value="Arabic Letters">Arabic Letters</option><option value="Harakat">Harakat</option><option value="Letter Combination">Letter Combination</option><option value="Makhraj & Sifat">Makhraj & Sifat</option><option value="Tajweed">Tajweed</option><option value="Quiz & Challenge">Quiz & Challenge</option><option value="Other">Other</option></select></label>
-            </div>
-            <label>Short description<input name="description" maxlength="180" placeholder="A short instruction shown on the activity card"></label>
-            <label>Paste your complete HTML code<textarea name="html" required rows="12" spellcheck="false" placeholder="<!doctype html> ..."></textarea></label>
-            <div class="code-warning">For safety, each game runs in an isolated sandbox. Do not paste passwords, API keys or other secrets into game code.</div>
-            <div class="form-actions"><button class="primary-btn" type="submit">Publish game <span>↗</span></button><button class="outline-btn" type="reset">Clear form</button></div>
-          </form>
-          <div id="adminGamesList" class="admin-list"></div>
+      <header class="topbar"><a class="mini-brand" href="#"><img class="mini-logo-landscape" src="./LOGO%20L.png" alt="" onerror="this.hidden=true"><span class="brand-fallback">KIDS QURAN <b>PLAY</b><small>Master Admin Console</small></span></a><div class="top-actions"><button id="backDashboard" class="soft-btn">← Dashboard</button><button id="adminLogoutBtn" class="outline-btn">Log out</button></div></header>
+      <main class="main-content admin-content"><div class="admin-title"><div><div class="eyebrow">CONTROL CENTER</div><h1>Master Admin Dashboard</h1><p class="muted">Manage categories, games and teacher access.</p></div><div class="admin-crown">✦ ADMIN</div></div>
+        <div class="stats-grid"><div class="stat-card"><span>Registered users</span><strong id="userStat">—</strong><small>Accounts in your platform</small></div><div class="stat-card"><span>Available activities</span><strong id="gameStat">100</strong><small>Built-in + custom games</small></div><div class="stat-card"><span>Categories</span><strong id="categoryStat">10</strong><small>Learning sections</small></div><div class="stat-card"><span>Access requests</span><strong id="pendingStat">—</strong><small>Waiting for your review</small></div></div>
+        <div class="admin-tabs"><button class="admin-tab active" data-admin-tab="games">＋ Add Game</button><button class="admin-tab" data-admin-tab="categories">▦ Categories</button><button class="admin-tab" data-admin-tab="users">♙ User Management</button></div>
+        <div id="adminLoading" class="admin-loading hidden">Loading your control centre…</div>
+        <section id="gamesAdmin" class="admin-panel"><div class="panel-heading"><div><h2>Game Library</h2><p class="muted">Add a self-contained HTML game. It appears in the teacher dashboard after publishing.</p></div><span class="pill">HTML GAME MODULE</span></div>
+          <form id="addGameForm" class="game-form"><div class="form-grid"><label>Game title<input name="title" required maxlength="70" placeholder="e.g. Find the Missing Letter"></label><label>Category<select id="gameCategory" name="category" required></select></label></div><label>Short description<input name="description" maxlength="180" placeholder="A short instruction shown on the activity card"></label><label>Paste your complete HTML code<textarea name="html" required rows="12" spellcheck="false" placeholder="<!doctype html> ..."></textarea></label><div class="code-warning">For safety, each game runs in an isolated sandbox. Do not paste passwords, API keys or other secrets into game code.</div><div class="form-actions"><button class="primary-btn" type="submit">Publish game <span>↗</span></button><button class="outline-btn" type="reset">Clear form</button></div></form><div id="adminGamesList" class="admin-list"></div>
         </section>
-        <section id="usersAdmin" class="admin-panel hidden">
-          <div class="panel-heading"><div><h2>User Management</h2><p class="muted">Create accounts, approve requests and control access.</p></div></div>
-          <form id="addUserForm" class="user-create-form">
-            <label>Name<input name="name" required placeholder="Teacher name"></label>
-            <label>Email<input name="email" type="email" required placeholder="teacher@example.com"></label>
-            <label>Temporary password<input name="password" type="password" minlength="8" required placeholder="At least 8 characters"></label>
-            <button class="primary-btn" type="submit">＋ Create user</button>
-          </form>
-          <div id="usersList" class="admin-list"></div>
-        </section>
+        <section id="categoriesAdmin" class="admin-panel hidden"><div class="panel-heading"><div><h2>Category Manager</h2><p class="muted">Create a new learning category for your teachers.</p></div><span class="pill">CATEGORY SETTINGS</span></div><form id="addCategoryForm" class="category-form"><label>Category name<input name="name" maxlength="50" required placeholder="e.g. Arabic Numbers"></label><label>Short description<input name="description" maxlength="120" placeholder="What will children learn?"></label><label>Icon / Arabic symbol<input name="icon" maxlength="12" placeholder="ا ب ت or ✦"></label><button class="primary-btn" type="submit">＋ Add category</button></form><div class="admin-list" id="adminCategoryList"></div></section>
+        <section id="usersAdmin" class="admin-panel hidden"><div class="panel-heading"><div><h2>User Management</h2><p class="muted">Create accounts and control teacher access.</p></div></div><form id="addUserForm" class="user-create-form"><label>Name<input name="name" required placeholder="Teacher name"></label><label>Email<input name="email" type="email" required placeholder="teacher@example.com"></label><label>Temporary password<input name="password" type="password" minlength="8" required placeholder="At least 8 characters"></label><button class="primary-btn" type="submit">＋ Create user</button></form><div id="usersList" class="admin-list"></div></section>
         <div id="adminMessage" class="message" role="status"></div>
       </main>
     </section>
-    <div id="gameOverlay" class="game-overlay hidden">
-      <div class="game-top"><button id="closeGame" class="outline-btn">← Back to activities</button><div id="gameOverlayTitle"></div><button id="fullscreenGame" class="soft-btn">⛶ Fullscreen</button></div>
-      <iframe id="gameFrame" title="Kids Quran Play activity" sandbox="allow-scripts allow-forms allow-pointer-lock" referrerpolicy="no-referrer"></iframe>
-    </div>
+    <div id="gameOverlay" class="game-overlay hidden"><div class="game-top"><button id="closeGame" class="outline-btn">← Back to activities</button><div id="gameOverlayTitle"></div><button id="fullscreenGame" class="soft-btn">⛶ Fullscreen</button></div><iframe id="gameFrame" title="Kids Quran Play activity" sandbox="allow-scripts allow-forms allow-pointer-lock" referrerpolicy="no-referrer"></iframe></div>
     <div id="toast" class="toast"></div>
   </div>
-  <script src="./config.js"></script>
-  <script src="./app.js"></script>
-</body>
-</html>
+  <script src="./config.js"></script><script src="./app.js"></script>
+</body></html>
